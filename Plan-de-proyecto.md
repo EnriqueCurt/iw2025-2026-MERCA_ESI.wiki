@@ -8,7 +8,7 @@
 1 o 2 / semana (Martes preferentemente)
 
 ## Definición de Done:
-
+(por especificar)
 
 ## Estrategia de CVS en GitHub:
 Trabajo desde la rama main.
@@ -17,7 +17,7 @@ Trabajo desde la rama main.
 Discord y WhatsApp.
 
 ## Herramienta de diseño de diagrama UML:
-
+(por especificar)
 
 ## IDE de Java:
 IntelliJ IDEA
