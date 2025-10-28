@@ -9,5 +9,4 @@
 ### 6. [Despliegue y entornos](https://github.com/EnriqueCurt/iw2025-2026-MERCA_ESI/wiki/Despliegue-y-Entornos)
 ### 7. [Pruebas](https://github.com/EnriqueCurt/iw2025-2026-MERCA_ESI/wiki/Pruebas)
 ### 8. [Seguridad](https://github.com/EnriqueCurt/iw2025-2026-MERCA_ESI/wiki/Seguridad)
-### 9. [Gestión](https://github.com/EnriqueCurt/iw2025-2026-MERCA_ESI/wiki/Gestión)
-### 10. [Informes](https://github.com/EnriqueCurt/iw2025-2026-MERCA_ESI/wiki/Informes)
+### 9. [Informes](https://github.com/EnriqueCurt/iw2025-2026-MERCA_ESI/wiki/Informes)
