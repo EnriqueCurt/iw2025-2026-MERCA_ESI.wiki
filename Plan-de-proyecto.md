@@ -4,10 +4,10 @@
 - Iván Guillén Márquez (developer full-stack)
 - Manuel García Raya (developer full-stack)
 
-# Frecuencia de reunión: 
+## Frecuencia de reunión: 
 1 o 2 / semana (Martes preferentemente)
 
-# Definición de Done:
+## Definición de Done:
 
 
 ## Estrategia de CVS en GitHub:
