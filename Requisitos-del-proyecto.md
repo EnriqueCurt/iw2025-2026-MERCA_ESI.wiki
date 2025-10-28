@@ -1,1 +1,80 @@
-Por especificar
+## **Requisitos funcionales**
+
+### 1.  Requisitos Funcionales
+
+### 2. Requisitos de Información
+
+### 3. Requisitos de tecnología
+A continuación se detallan los requisitos de tecnología utilizados:
+
+#### Lenguaje de Programación
+- **Java 21**: El lenguaje de programación utilizado para el desarrollo del sistema web.
+
+#### Frameworks
+
+#### Herramientas de Gestión de Proyecto
+
+#### Base de Datos
+
+#### Herramientas de Gestión
+- **GitHub**: Herramienta utilizada para la colaboración en el código y control de versiones.
+- **Projects de GitHub**: Herramienta para la gestión del tiempo y los recursos del proyecto.
+- **Wiki de GitHub**: Plataforma utilizada para la gestión de la documentación del proyecto.
+
+### 4. Reglas de negocio
+
+## **Requisitos no funcionales**: 
+
+### 1. Requisitos No Funcionales de Seguridad
+
+* El sistema debe garantizar la confidencialidad de los datos de los usuarios.
+
+### 2. Requisitos No Funcionales de Interoperabilidad 
+
+### 3. Requisitos No Funcionales de Operabilidad 
+
+* El sistema debe ser fácil de usar tanto para los interesados en los proyectos como para el personal técnico y de gestión.
+
+### 4. Requisitos No Funcionales de Portabilidad
+
+* La aplicación debe poder ejecutarse en diferentes navegadores y dispositivos sin perder funcionalidad.
+
+### 5. Requisitos No Funcionales de Eficiencia
+
+* El sistema debe ser capaz de manejar múltiples solicitudes de manera simultánea sin afectar el rendimiento.
+
+### 6. Requisitos No Funcionales de Fiabilidad
+
+* Debe garantizar una alta disponibilidad, con un tiempo de inactividad mínimo.
+
+### 7. Requisitos No Funcionales de Mantenibilidad
+
+* El código debe estar diseñado de manera modular y ser fácilmente ampliable, manteniendo un nivel mínimo de deuda técnica y contando con una documentación clara para simplificar su mantenimiento y posibles actualizaciones.
+
+
+
+## **Requisitos técnicos**
+
+* Entorno de gráfico: _Intellij_
+* Requisitos de tecnología:
+    * _Java 21_
+* Herramienta de gestión de proyecto:
+* Plataforma de servicios en la nube:
+* Base de Datos:
+
+## **Dependencias y tecnologías utilizadas**: Bibliotecas, APIs, herramientas y servicios externos, con detalles de las versiones utilizadas.
+
+### Dependencias y Tecnologías
+
+
+### Herramientas y Servicios Externos
+
+#### Maven:
+- Utilizado para la gestión de dependencias y la construcción del proyecto.
+- **maven-wrapper** incluido en el proyecto.
+
+#### IDE:
+- En el proyecto utilizamos de IDE, IntelliJ DEA.
+
+#### Servidor de Aplicaciones:
+- El proyecto se ejecuta en un servidor embebido de Spring Boot, normalmente en el puerto 8080.
