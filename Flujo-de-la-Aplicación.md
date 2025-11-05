@@ -1,6 +1,8 @@
 01/11/2025
 Boceto en balsamiq del flujo de vistas de la aplicación
 [idea de proyecto MERCA-ESI.pdf](https://github.com/user-attachments/files/23308043/idea.de.proyecto.MERCA-ESI.pdf)
+
+
 <img width="1348" height="850" alt="image" src="https://github.com/user-attachments/assets/6dff104b-e510-48fb-bc9f-dff2f02a9c9b" />
 <img width="1266" height="811" alt="image" src="https://github.com/user-attachments/assets/dbc0e319-e6fd-422f-9ec1-101fcdb87c31" />
 <img width="1189" height="764" alt="image" src="https://github.com/user-attachments/assets/ad25a17b-b95b-44cc-9c0c-74d4734be7d8" />
