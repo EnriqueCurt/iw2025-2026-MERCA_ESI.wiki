@@ -1,8 +1,8 @@
 # Integrantes:
-- Alejandro Pedro Alonso-Basurto Díaz (developer full-stack, SCRUM master)
-- Juan Carlos Fernández Piña (developer full-stack)
-- Iván Guillén Márquez (developer full-stack)
-- Manuel García Raya (developer full-stack)
+- Enrique Curt Moscoso (SCRUM master, Arquitecto software)
+- Juan Carlos Fernández Piña (Diseñador de interfaz de usuario, Tester)
+- Iván Guillén Márquez (Programador, Analista )
+- Manuel García Raya (Product Owner, Administrador de sistemas)
 
 ## Frecuencia de reunión: 
 1 o 2 / semana (Martes preferentemente)
