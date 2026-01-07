@@ -4,7 +4,6 @@ Hemos desplegado la aplicación en Render, ya que el despliegue es muy fácil y 
 
 ## Despliegue de la Base de Datos
 
-## Despliegue Físico
 ## Diagrama de Arquitectura Física
 
 El diagrama muestra la arquitectura física del sistema MERCA-ESI desplegado en Render. 
