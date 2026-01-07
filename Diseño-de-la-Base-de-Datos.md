@@ -54,12 +54,13 @@
   - Total, importe total del pedido.
   - Estado, estado del pedido.
 
-* **DetallePedido** tiene 4 atributos:
-  - Id_pedido, identificador del pedido, FK, no nulo.
-  - Id_producto, identificador del producto, FK, no nulo.
+* **DetallePedido** tiene 6 atributos:
+  - Id, es la clave primaria.
+  - Id_pedido, identificador del pedido, FK.
+  - Id_producto, identificador del producto, FK.
+  - Id_menu, identificador del menú, FK.
   - Cantidad
-  - Precio_unitario
-  - CalcularSubtotal(), método que calcula el subtotal del detalle.
+  - PrecioUnitario
 
 * **Ingrediente** tiene 5 atributos:
   - Id_ingrediente, es la clave primaria.
