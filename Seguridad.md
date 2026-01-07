@@ -8,4 +8,4 @@ Y en esta otra se pude ver que se restringe el acceso para que solo las personas
 
 <img width="713" height="51" alt="image" src="https://github.com/user-attachments/assets/b002b1a6-befe-4d62-babf-e3f297af420e" />
 
-Las contraseñas son hasheadas.
+Las contraseñas son hasheadas para así mantenerlas más protegidas.
