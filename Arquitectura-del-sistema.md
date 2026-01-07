@@ -15,3 +15,4 @@
 
 
 #### 4. Diagrama de Clases C4
+[Diseño de la Base de Datos](https://github.com/EnriqueCurt/iw2025-2026-MERCA_ESI/wiki/Diseño-de-la-Base-de-Datos)
