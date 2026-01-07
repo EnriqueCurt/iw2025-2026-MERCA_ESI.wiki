@@ -8,6 +8,5 @@ https://iw2025-2026-merca-esi.onrender.com/
 ### 4. [Diseño de la Base de Datos](https://github.com/EnriqueCurt/iw2025-2026-MERCA_ESI/wiki/Diseño-de-la-Base-de-Datos)
 ### 5. [Flujo de la Aplicación](https://github.com/EnriqueCurt/iw2025-2026-MERCA_ESI/wiki/Flujo-de-la-Aplicación)
 ### 6. [Despliegue y entornos](https://github.com/EnriqueCurt/iw2025-2026-MERCA_ESI/wiki/Despliegue-y-Entornos)
-### 7. [Pruebas](https://github.com/EnriqueCurt/iw2025-2026-MERCA_ESI/wiki/Pruebas)
-### 8. [Seguridad](https://github.com/EnriqueCurt/iw2025-2026-MERCA_ESI/wiki/Seguridad)
-### 9. [Informes](https://github.com/EnriqueCurt/iw2025-2026-MERCA_ESI/wiki/Informes)
+### 7. [Seguridad](https://github.com/EnriqueCurt/iw2025-2026-MERCA_ESI/wiki/Seguridad)
+### 8. [Informes](https://github.com/EnriqueCurt/iw2025-2026-MERCA_ESI/wiki/Informes)
