@@ -11,10 +11,16 @@ A continuación se detallan los requisitos de tecnología utilizados:
 - **Java 21**: El lenguaje de programación utilizado para el desarrollo del sistema web.
 
 #### Frameworks
+- **Spring Framework 6**: Framework utilizado para el desarrollo de aplicaciones Java, estructurando el sistema de manera eficiente.
+- **Vaadin 24**: Framework para la creación de interfaces de usuario web modernas basado en Java.
 
 #### Herramientas de Gestión de Proyecto
+- **Apache Maven**: Herramienta para la gestión de proyectos y dependencias en Java.
+- **Render**: Plataforma en la nube de Amazon para el despliegue y gestión de aplicaciones web.
 
 #### Base de Datos
+- **Tipo**: Relacional
+- **Herramienta**: PostgreSQL (sistema de gestión de bases de datos).
 
 #### Herramientas de Gestión
 - **GitHub**: Herramienta utilizada para la colaboración en el código y control de versiones.
@@ -58,9 +64,11 @@ A continuación se detallan los requisitos de tecnología utilizados:
 * Entorno de gráfico: _Intellij_
 * Requisitos de tecnología:
     * _Java 21_
-* Herramienta de gestión de proyecto:
-* Plataforma de servicios en la nube:
-* Base de Datos:
+    * _Spring Framework 6_
+    * _Vaadin 24_
+* Herramienta de gestión de proyecto: _Apache Maven_
+* Plataforma de servicios en la nube: _Render_
+* Base de Datos: _PostgreSQL_
 
 ## **Dependencias y tecnologías utilizadas**: Bibliotecas, APIs, herramientas y servicios externos, con detalles de las versiones utilizadas.
 
