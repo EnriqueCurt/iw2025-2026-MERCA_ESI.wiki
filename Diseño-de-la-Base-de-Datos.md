@@ -1,6 +1,5 @@
 ## 1. **Modelo de Clases**
-<img width="599" height="1328" alt="UML" src="https://github.com/user-attachments/assets/da31f472-5456-45a6-a726-e8da24e44fdb" />
-
+<img width="1546" height="567" alt="UML" src="https://github.com/user-attachments/assets/07166d3f-98ca-4bab-b86d-cb8283be7f85" />
 
 ##  **2. Descripción de las tablas y relaciones**: Estructura detallada de las tablas, claves primarias, foráneas y relaciones.
 
