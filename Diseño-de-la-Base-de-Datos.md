@@ -1,8 +1,7 @@
 ## 1. **Modelo de Clases**
 <img width="1546" height="567" alt="UML" src="https://github.com/user-attachments/assets/07166d3f-98ca-4bab-b86d-cb8283be7f85" />
 
-##  **2. Descripción de las tablas y relaciones**: Estructura detallada de las tablas, claves primarias, foráneas y relaciones.
-
+##  **2. Descripción de las tablas **
 * **Producto** tiene 7 atributos:
   - Id_producto, es la clave primaria.
   - Nombre
