@@ -1,5 +1,5 @@
 ## 1. **Modelo de Clases**
-<img width="1546" height="567" alt="UML" src="https://github.com/user-attachments/assets/07166d3f-98ca-4bab-b86d-cb8283be7f85" />
+![UML](https://github.com/user-attachments/assets/3510f7a8-7f92-4adc-af6d-815281b744cb)
 
 ## 2. **Descripción de las tablas**
 * **Producto** tiene 7 atributos:
