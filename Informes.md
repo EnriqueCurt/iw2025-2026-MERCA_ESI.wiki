@@ -1,6 +1,5 @@
 ## LighthHouse
 <img width="967" height="729" alt="image" src="https://github.com/user-attachments/assets/326fcfbf-53b5-4fd2-9962-4f3d8b5e0a4e" />
-# Informe de rendimiento del sitio web
 
 ###  Puntuaciones generales
 - **Rendimiento:** 🟢 95  
