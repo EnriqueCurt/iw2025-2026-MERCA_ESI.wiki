@@ -20,4 +20,4 @@ Discord y WhatsApp.
 IntelliJ IDEA
 
 ## Tecnologías:
-Maven, Vaadin, Spring, MySQL
+Maven, Vaadin, Spring, PostgreSQL
