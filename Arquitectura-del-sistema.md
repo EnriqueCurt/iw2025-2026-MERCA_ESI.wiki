@@ -1,6 +1,8 @@
 
 ## Patrón Arquitectónico
 
+## Modelo de Casos de Uso
+<img width="496" height="1381" alt="UseCases_System-Diagrama_de_Casos_de_Uso___Sistema_de_Pedidos" src="https://github.com/user-attachments/assets/d20b9482-e94a-4369-a312-b28546b3d4f7" />
 
 ## Modelo C4
 
