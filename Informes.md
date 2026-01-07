@@ -33,7 +33,3 @@ El sitio web ofrece una **experiencia de usuario muy rápida y estable**, cumpli
 - Optimizar el **SEO** (metadatos, estructura semántica y contenido).
 
 **Estado general:** Muy sólido y técnicamente bien optimizado 
-
-
-## Sonarqube
-
