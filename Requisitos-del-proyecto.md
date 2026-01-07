@@ -1,6 +1,63 @@
 ## **Requisitos funcionales**
 
 ### 1.  Requisitos Funcionales
+Uno de los muchos requisitos funcionales es detallado a continuación
+
+## CU-02 – Crear producto
+
+**Actor principal:**  
+Empleado
+
+**Objetivo:**  
+Permitir a un empleado crear un nuevo producto en el sistema para que esté disponible en el catálogo.
+
+**Precondiciones:**  
+1. El empleado está registrado en el sistema.  
+1. El empleado ha iniciado sesión.  
+1. El empleado dispone de permisos para la gestión de productos.
+
+**Postcondiciones:**  
+1. El producto queda registrado en el sistema.  
+1. El producto pasa a estar disponible (o pendiente de activación) en el catálogo.
+
+---
+
+### Flujo principal de eventos
+
+1. El empleado accede a la sección de gestión de productos.  
+1. El empleado selecciona la opción **Crear producto**.  
+1. El sistema muestra el formulario de creación de producto.  
+1. El empleado introduce los datos del producto (nombre, descripción, precio, categoría, estado, etc.).  
+1. El empleado confirma la creación del producto.  
+1. El sistema valida la información introducida.  
+1. El sistema registra el nuevo producto.  
+1. El sistema muestra un mensaje confirmando que el producto ha sido creado correctamente.
+
+---
+
+### Flujos alternativos
+
+**A1: Datos incompletos o incorrectos**
+
+1. En el paso de validación, el sistema detecta que faltan datos obligatorios o que alguno de los valores introducidos no es válido.  
+1. El sistema muestra un mensaje indicando los errores detectados.  
+1. El empleado corrige la información introducida.  
+1. El caso de uso se retoma desde la confirmación de la creación del producto.
+
+---
+
+### Excepciones
+
+**E1: Empleado sin permisos**
+
+1. Si el empleado no dispone de permisos para crear productos, el sistema cancela la operación.  
+1. El sistema muestra un mensaje informativo al empleado.
+
+---
+
+**Notas:**  
+Este caso de uso se describe a nivel de análisis y no incluye detalles técnicos de implementación ni de interfaz.
+
 
 ### 2. Requisitos de Información
 <img width="680" height="852" alt="image" src="https://github.com/user-attachments/assets/4cb3c66c-d288-4e3a-b79e-6c85d4d66891" />
