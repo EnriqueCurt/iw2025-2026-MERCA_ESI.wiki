@@ -16,9 +16,6 @@ Trabajo desde la rama main.
 ## Herramienta de comunicación:
 Discord y WhatsApp.
 
-## Herramienta de diseño de diagrama UML:
-(por especificar)
-
 ## IDE de Java:
 IntelliJ IDEA
 
