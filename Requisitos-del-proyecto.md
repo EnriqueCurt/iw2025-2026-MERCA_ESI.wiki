@@ -3,6 +3,87 @@
 ### 1.  Requisitos Funcionales
 
 ### 2. Requisitos de Información
+@startuml
+!theme plain
+top to bottom direction
+skinparam linetype ortho
+
+class Categoria {
+  nombre
+}
+
+class Producto {
+  nombre
+  descripcion
+  precio
+  esOferta
+  estado
+}
+
+class Menu {
+  nombre
+  descripcion
+  precio
+  esOferta
+  estado
+}
+
+class Ingrediente {
+  nombre
+  descripcion
+  estado
+}
+
+class Cliente {
+  nombre
+  email
+  telefono
+  puntos
+}
+
+class Empleado {
+  nombre
+  email
+  telefono
+}
+
+class Rol {
+  nombre
+}
+
+class Establecimiento {
+  direccion
+  horario
+  informacion
+  telefono
+}
+
+class Pedido {
+  fecha
+  estado
+  total
+  direccion
+  aDomicilio
+  paraLlevar
+}
+
+class DetallePedido {
+  cantidad
+  precioUnitario
+}
+
+' Relaciones
+Categoria "1" -- "0..*" Producto
+Menu "1" -- "0..*" Producto
+Pedido "1" -- "1..*" DetallePedido
+DetallePedido "*" -- "1" Producto
+Cliente "1" -- "0..*" Pedido
+Empleado "1" -- "0..*" Pedido
+Empleado "0..*" -- "0..*" Rol
+Producto "0..*" -- "0..*" Ingrediente
+
+@enduml
+
 
 ### 3. Requisitos de tecnología
 A continuación se detallan los requisitos de tecnología utilizados:
